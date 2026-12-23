@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Help and safety information for Momentum, the weekly exercise guide for early-stage Parkinson's disease.">
+<title>Momentum Support</title>
+<style>
+:root{
+  --ground:#F3F6F5; --surface:#FFFFFF; --ink:#13201D; --muted:#52635D; --line:#D5DFDB;
+  --primary:#0F5C57; --primary-ink:#FFFFFF; --primary-soft:#DCEDEA;
+  --danger:#B3261E; --danger-soft:#FBE4E1;
+  --f-display:"Barlow Condensed","Arial Narrow","Helvetica Neue",Arial,sans-serif;
+  --f-body:"Atkinson Hyperlegible",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+}
+@media (prefers-color-scheme: dark){
+  :root{ --ground:#0E1513; --surface:#16201D; --ink:#E4ECE9; --muted:#9AABA5; --line:#2A3833;
+         --primary:#46C2B6; --primary-ink:#06201D; --primary-soft:#173A36;
+         --danger:#FF8A80; --danger-soft:#3D1A17; }
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0; background:var(--ground); color:var(--ink); font:1.0625rem/1.6 var(--f-body)}
+.wrap{max-width:720px; margin:0 auto; padding:32px 16px 64px}
+header{display:flex; align-items:center; gap:14px}
+.mark{flex:none; width:48px; height:48px; border-radius:12px; background:var(--primary); display:grid; place-items:center}
+.mark svg{width:28px; height:28px; stroke:var(--ground)}
+.brand{font:700 1.5rem/1 var(--f-display); letter-spacing:.01em}
+h1{font:700 clamp(2rem,7vw,2.75rem)/1.05 var(--f-display); margin:24px 0 8px}
+h2{font:700 1.5rem/1.15 var(--f-display); margin:40px 0 10px; letter-spacing:.01em}
+p,li{max-width:66ch}
+ul,ol{padding-left:1.3em}
+li{margin:.35em 0}
+a{color:var(--primary); text-underline-offset:2px}
+.lead{font-size:1.15rem}
+.card{background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:4px 18px; margin:12px 0}
+details{border-bottom:1px solid var(--line)}
+details:last-child{border-bottom:0}
+summary{cursor:pointer; list-style:none; padding:16px 32px 16px 0; position:relative; font-weight:700; min-height:48px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:""; position:absolute; right:6px; top:22px; width:10px; height:10px; border-right:2.5px solid var(--primary); border-bottom:2.5px solid var(--primary); transform:rotate(45deg); transition:transform .15s}
+details[open] summary::after{transform:rotate(-135deg); top:26px}
+details > div{padding:0 0 14px}
+details > div > :first-child{margin-top:0}
+.path{font-weight:700}
+.safety{background:var(--danger-soft); border-left:4px solid var(--danger); border-radius:10px; padding:14px 18px; margin:14px 0}
+.safety h3{font:700 1.2rem/1.2 var(--f-display); margin:0 0 6px; letter-spacing:.01em}
+.safety ul{margin:.4em 0 0}
+.contact{background:var(--primary-soft); border-radius:12px; padding:16px 18px}
+.contact p{margin:.3em 0}
+footer{margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.95rem}
+@media (prefers-reduced-motion: reduce){ summary::after{transition:none} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+    <span class="brand">Momentum</span>
+  </header>
+
+  <h1>Help and support</h1>
+  <p class="lead">Momentum is a weekly exercise guide for people with early-stage Parkinson's disease. It turns an exercise plan modeled on published research into a simple daily checklist, at your gym or at home.</p>
+
+  <h2>What the app does</h2>
+  <p>The first time you open Momentum, you answer 4 quick questions. Your answers pick your level (Gentle start, Standard or Already active) and set a few safety limits. Your plan starts next Monday, or this week if you prefer.</p>
+  <p>Momentum has five tabs at the bottom of the screen.</p>
+  <ul>
+    <li><strong>Today:</strong> a big "Next up" card for your next workout, with <strong>Open workout</strong> and <strong>Not up to it today?</strong>. Then the rest of the day, and how your week is going. A switch picks "At the club" or "At home" for the day.</li>
+    <li><strong>Workout player</strong> (tap Open workout): tap <strong>Start workout</strong> and a spoken coach and beeps guide you through each part, even with the screen locked. It also has steps, coaching cues, a walking or pedaling metronome, and "Set done" with a rest timer for strength work. "Watch how" opens a short demonstration video inside the app. "Log it" records minutes, effort and weights.</li>
+    <li><strong>Progress:</strong> three parts. <em>This week</em>: your days, totals, an 8-week chart, and a 4-week summary you can copy for your doctor or physical therapist. <em>Check-ins</em>: simple self-tests every 4 weeks. <em>Body</em>: your Apple Health measures and InBody results.</li>
+    <li><strong>Plan:</strong> topics that each open a page: your phases, the weekly dose, research news, studies recruiting people with early Parkinson's, the five kinds of exercise and their research, how hard to work, tips, words to know, and the studies behind the program.</li>
+    <li><strong>Exercises:</strong> search every exercise, or browse by gym area or by type. Each exercise has one page with steps, cues and videos. The gym guide covers your first visit, your gym bag, questions for the staff, and the sauna.</li>
+    <li><strong>Settings:</strong> pages for display, your plan, heart rate, reminders, Apple Health, your data, safety and when to stop, privacy, and about.</li>
+  </ul>
+  <p>Everything you enter stays on your iPhone. There is no account. Apple Health is optional, and what Momentum reads from it stays on your iPhone too. See the <a href="https://datovar4.github.io/momentum/privacy">privacy policy</a>.</p>
+
+  <h2>Common questions</h2>
+  <div class="card">
+    <details>
+      <summary>My reminders are not showing up</summary>
+      <div>
+        <ol>
+          <li>In Momentum, open <span class="path">Settings &rsaquo; Reminders</span>. Make sure reminders are on and the right days and time are picked.</li>
+          <li>If Momentum says notifications are off, tap the button to open iOS Settings. Or open the iOS <span class="path">Settings app &rsaquo; Notifications &rsaquo; Momentum</span> and turn on <strong>Allow Notifications</strong>.</li>
+          <li>Check that a Focus mode (such as Sleep or Do Not Disturb) is not silencing Momentum at that time. If you use Scheduled Summary, make sure Momentum is not included in it, or your reminder may arrive late.</li>
+          <li>Momentum plans your reminders about 6 weeks ahead and updates them each time you open it. If you have not opened Momentum for a few weeks, open it once to plan them again.</li>
+        </ol>
+      </div>
+    </details>
+    <details>
+      <summary>I am moving to a new iPhone</summary>
+      <div>
+        <p>If you set up your new iPhone from a backup (iCloud Backup, Quick Start from your old phone, or a computer backup), Momentum and your data come along.</p>
+        <p>To be safe, also save a backup file first:</p>
+        <ol>
+          <li>On your old iPhone, open <span class="path">Settings &rsaquo; Your data</span> and tap <strong>Save a backup file</strong>. Save it to the Files app (iCloud Drive), AirDrop it, or email it to yourself.</li>
+          <li>On your new iPhone, install Momentum, open <span class="path">Settings &rsaquo; Your data</span>, and tap <strong>Restore from a backup</strong>. You will be asked to confirm before anything is replaced.</li>
+        </ol>
+        <p>The backup file has your logs, check-ins, settings and typed-in InBody results. It does not have Apple Health data, which Momentum never stores. Your Health data moves with the Health app itself. On the new iPhone, open <span class="path">Settings &rsaquo; Apple Health</span> and tap <strong>Connect Apple Health</strong> or <strong>Allow access</strong>, whichever it shows.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I connect Apple Health?</summary>
+      <div>
+        <ol>
+          <li>Open <span class="path">Progress &rsaquo; Body</span> and tap <strong>Connect Apple Health</strong>. (It is also in <span class="path">Settings &rsaquo; Apple Health</span>.)</li>
+          <li>Apple's Health screen opens. Turn on the kinds of data you want Momentum to read, then tap <strong>Allow</strong>. You can change this later.</li>
+          <li>Your measures appear under <span class="path">Progress &rsaquo; Body</span>: weight, body fat, lean mass, resting heart rate, cardio fitness (VO2 max), walking speed, step length, walking steadiness, daily steps, six-minute walk and BMI. Tap a card to see a chart and what the number means.</li>
+        </ol>
+        <p>Two optional extras:</p>
+        <ul>
+          <li><strong>Save my workouts to Apple Health</strong> (<span class="path">Settings &rsaquo; Apple Health</span>, off at first). Each session you log today is saved to Health as a workout, with its type and time.</li>
+          <li><strong>Use Apple Watch average</strong> in the log fills in your average heart rate for the session, if you wore an Apple Watch.</li>
+        </ul>
+        <p>Health data stays on your iPhone. Momentum never sends it anywhere. Apple Health is optional; everything else in Momentum works without it.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I get my InBody scans into Momentum?</summary>
+      <div>
+        <p>There are two ways. You can use both.</p>
+        <ul>
+          <li><strong>Through Apple Health (automatic).</strong> In the InBody app, turn on its connection to Apple Health. Then connect Apple Health in Momentum (see above). After each scan syncs, the numbers the InBody app shares with Apple Health, such as weight and body fat, show up under <span class="path">Progress &rsaquo; Body</span>. If they don't, open the Health app and check that the InBody app is allowed to write that data.</li>
+          <li><strong>Type them in.</strong> Open <span class="path">Progress &rsaquo; Body</span> and tap <strong>Add InBody result</strong>. Copy the numbers from your result sheet or the InBody app: weight, skeletal muscle mass ("SMM"), body fat ("PBF"), lean body mass (optional), and a note if you like. Tap <strong>Save result</strong>.</li>
+        </ul>
+        <p>Apple Health has no place for skeletal muscle mass, so type that in after each scan. Results you type in show as diamonds on the charts. To change or remove one, open the measure in <span class="path">Progress &rsaquo; Body</span>. They are saved in Momentum and included in your backup files.</p>
+      </div>
+    </details>
+    <details>
+      <summary>A measure says "No data yet"</summary>
+      <div>
+        <ol>
+          <li><strong>Check Momentum's access.</strong> For privacy, Apple Health does not tell apps whether you allowed reading, so a kind of data you turned off simply looks empty. Open the Health app, tap your picture at the top right, then <strong>Apps</strong>, then <strong>Momentum</strong>, and turn on the data you want.</li>
+          <li><strong>Check that something is recording it.</strong> Weight and body composition come from the InBody app or a smart scale (or type an InBody result in). Resting heart rate, cardio fitness and six-minute walk come from an Apple Watch worn through the day. Walking speed, step length and walking steadiness come from your iPhone when you carry it in a pocket while you walk; steadiness is worked out about once a week. Steps come from your iPhone or Apple Watch.</li>
+          <li><strong>Give it time.</strong> Some measures need several days of wearing or carrying the device before the first value appears.</li>
+        </ol>
+        <p>Measures with no data wait under <strong>Show all</strong> at the bottom of <span class="path">Progress &rsaquo; Body</span>, each with a hint. Momentum reads Apple Health again when you come back to the app.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I turn off Apple Health access?</summary>
+      <div>
+        <ul>
+          <li><strong>Stop saving workouts:</strong> in <span class="path">Settings &rsaquo; Apple Health</span>, turn off <strong>Save my workouts to Apple Health</strong>.</li>
+          <li><strong>Stop showing Health data in Momentum:</strong> in <span class="path">Settings &rsaquo; Apple Health</span>, tap <strong>Disconnect</strong>.</li>
+          <li><strong>Take away access completely:</strong> open the Health app, tap your picture at the top right, then <strong>Apps</strong>, then <strong>Momentum</strong>, and turn each kind of data off.</li>
+        </ul>
+        <p>Workouts Momentum already saved stay in Apple Health until you delete them in the Health app. InBody results you typed in stay in Momentum until you remove them.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What are the 4 questions for? How do I change my level?</summary>
+      <div>
+        <p>The 4 questions ask how active you have been, whether you have fallen or your feet feel stuck (freezing), whether you take a medicine that lowers your heart rate, and whether your doctor has said hard exercise is OK. Your answers pick your level and set a few safety limits:</p>
+        <ul>
+          <li><strong>Gentle start</strong> adds 4 easier weeks first. <strong>Standard</strong> is the main plan. <strong>Already active</strong> starts at week 5.</li>
+          <li>Until your doctor says hard exercise is OK, your cardio stays at a Moderate effort.</li>
+          <li>If you have fallen or have freezing, a few balance moves are swapped for versions you do holding a rail.</li>
+          <li>If you take heart-rate medicine (or are not sure), Momentum shows effort and the talk test instead of heart-rate numbers.</li>
+        </ul>
+        <p>To change them, open <span class="path">Settings &rsaquo; Your plan</span>. Tap <strong>Answer the 4 questions again</strong>, or pick a level under <strong>Change level</strong>. Your history stays.</p>
+      </div>
+    </details>
+    <details>
+      <summary>What does "Not up to it today?" do?</summary>
+      <div>
+        <p>On Today, tap <strong>Not up to it today?</strong> under the Next up card. Pick one:</p>
+        <ul>
+          <li><strong>Easier version:</strong> lighter effort and a little less of each part.</li>
+          <li><strong>Short on time (20 min):</strong> a 20-minute version of today's workout.</li>
+          <li><strong>Rest today:</strong> take the day off. It won't count as missed.</li>
+          <li><strong>Do it tomorrow:</strong> moves what is left today to tomorrow.</li>
+        </ul>
+        <p>You can tap <strong>Undo</strong> right away. Later, <strong>Back to the plan</strong> undoes an easier, 20-minute or rest day.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I repeat a week, or go back a week?</summary>
+      <div>
+        <p>Open <span class="path">Settings &rsaquo; Your plan</span>. Under <strong>This week</strong>, tap <strong>Repeat this week</strong>, <strong>Go back a week</strong> or <strong>Skip ahead a week</strong>. Each one can be undone, and your earlier weeks keep their numbers. Weeks run Monday to Sunday.</p>
+        <p>Momentum also suggests this on Today when it helps: a "Welcome back" card after a break, or a card at the start of a week when the last two weeks felt too hard or many sessions were missed. It is fine to repeat a week. Progress does not need to be perfect.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I turn the voice coach on or off?</summary>
+      <div>
+        <p>In a workout, the panel at the bottom of the screen has a <strong>Voice on</strong> / <strong>Voice off</strong> button. Tap it to switch. The beeps stay on. Momentum remembers your choice for your next workouts. The voice is on at first.</p>
+      </div>
+    </details>
+    <details>
+      <summary>Why does Momentum keep talking when my screen is locked?</summary>
+      <div>
+        <p>So you can exercise with your phone locked or in your pocket. The coach and beeps play only while a workout timer or the metronome is running. They stop when you tap <strong>Pause</strong> or the workout ends.</p>
+        <ul>
+          <li>To quiet only the voice, tap <strong>Voice off</strong>. To stop everything, unlock your phone and tap <strong>Pause</strong>.</li>
+          <li>Your music keeps playing. It gets quieter only while the coach speaks.</li>
+          <li>The beeps and voice play even when your iPhone is set to silent. Use the volume buttons to make them softer or louder.</li>
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Heart-rate zones, beta-blockers and the effort scale</summary>
+      <div>
+        <p>Momentum estimates your maximum heart rate from your age (208 &minus; 0.7 &times; age). Everyone is different, so the zones are only estimates. Your true maximum can be 10 or more beats higher or lower.</p>
+        <p>Some medicines, such as beta-blockers (for example metoprolol, atenolol or propranolol), keep your heart rate low. Then heart-rate targets would mislead you. In the 4 questions, or later in <span class="path">Settings &rsaquo; Heart rate</span>, answer <strong>Yes</strong> or <strong>Not sure</strong> to the medicine question. Momentum will guide you with the 0 to 10 effort scale and the talk test instead.</p>
+        <p>Ask your doctor what effort level is safe for you. If the numbers and your body disagree, trust your body and slow down.</p>
+      </div>
+    </details>
+    <details>
+      <summary>My gym does not have a machine in the plan</summary>
+      <div>
+        <p>Equipment differs from gym to gym. Many exercises list other options under <strong>Or do instead</strong>, for when a machine is busy or missing. You can also switch that day to <strong>At home</strong> for a version that needs little or no equipment. A trainer at your gym can help you find a similar machine.</p>
+      </div>
+    </details>
+    <details>
+      <summary>"Watch how" videos do not open</summary>
+      <div>
+        <p>Videos open inside Momentum, in a Safari window, so your workout timer keeps running. Tap <strong>Close</strong> to go back. You need an internet connection for videos. Everything else in Momentum works without one. Momentum does not make these videos, and a video may occasionally be removed by its owner.</p>
+        <p>Each "Watch how" button shows a picture from its video. The pictures are built into Momentum, so you see them even with no connection. If a video has no picture, you see a plain box with a play symbol instead.</p>
+      </div>
+    </details>
+    <details>
+      <summary>The text is too small</summary>
+      <div>
+        <p>Open <span class="path">Settings &rsaquo; Display</span> to pick a larger text size, turn on high contrast, or reduce motion.</p>
+      </div>
+    </details>
+    <details>
+      <summary>How do I delete my data?</summary>
+      <div>
+        <p>Open <span class="path">Settings &rsaquo; Your data</span> and tap <strong>Reset all data</strong>, then confirm. Or delete the app. Your data is only on your iPhone (and in your own backups), so we have nothing to delete on our side.</p>
+        <p>Resetting or deleting Momentum does not change Apple Health. Workouts Momentum saved there stay until you delete them in the Health app.</p>
+      </div>
+    </details>
+  </div>
+
+  <h2>Safety</h2>
+  <p>Momentum is an educational tool, not medical advice. It does not diagnose, treat, cure or slow Parkinson's disease or any other condition, and it does not monitor you.</p>
+  <ul>
+    <li>Get your doctor's OK before you start, especially for hard (vigorous) exercise. If you can, have a physical therapist who knows Parkinson's check your balance and adjust the plan for you.</li>
+    <li>Do balance work within reach of a rail, wall or sturdy support.</li>
+    <li>Plan workouts for times when your medicine is working well. Never change your medicine schedule on your own.</li>
+    <li>Take care with the sauna, steam room and whirlpool. Heat after exercise can make you dizzy.</li>
+  </ul>
+  <div class="safety" role="note">
+    <h3>Stop and get help</h3>
+    <ul>
+      <li>Call 911 (or your local emergency number) for chest pain or pressure, or sudden weakness, numbness, confusion, trouble speaking or vision loss.</li>
+      <li>Stop if you are very short of breath, dizzy or faint, if your heartbeat feels unusual, if you fall, or if you have sharp or worsening pain.</li>
+      <li>If you are ever unsure, stop. You can always finish another day.</li>
+    </ul>
+  </div>
+
+  <h2>Contact us</h2>
+  <div class="contact">
+    <p>A support email address will be listed here before Momentum is released.</p>
+    <p>Please tell us your iPhone model, your iOS version, and the Momentum version (in <span class="path">Settings &rsaquo; About</span>). We cannot see your data, and you do not need to send us any health details.</p>
+    <p>We cannot give medical advice. For questions about your health, please ask your doctor or physical therapist.</p>
+  </div>
+
+  <footer>
+    <p>Momentum is not affiliated with, sponsored by, or endorsed by any gym, research group, foundation or video channel named in the app. &middot; <a href="https://datovar4.github.io/momentum/privacy">Privacy policy</a></p>
+  </footer>
+</div>
+</body>
+</html>
