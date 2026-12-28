@@ -1,9 +1,55 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-22",
-  "lastUpdated": "2026-12-22",
-  "approvedAt": "2026-12-22",
+  "lastChecked": "2026-12-28",
+  "lastUpdated": "2026-12-28",
+  "approvedAt": "2026-12-28",
   "news": [
+    {
+      "id": "vista-pd-tremor-trial-sites",
+      "date": "2026-12-28",
+      "updated": "2026-12-28",
+      "title": "Vista PD, a tremor-focused drug trial, now enrolling in 12 states",
+      "summary": "Vima Therapeutics' Phase 2 trial of VIM0423, a pill that pairs an older anticholinergic tremor drug with a second ingredient meant to reduce its side effects, has 15 sites open in 12 states, according to a registry update posted December 28. Newly open states are Arizona, Maryland, North Carolina, Virginia and Washington, joining California, Florida, Georgia, Michigan, Ohio, Tennessee and Texas. Sites in Connecticut, Kansas, New Mexico and New York are listed but not yet open. The trial enrolls adults 18 to 65 whose Parkinson's includes tremor, either on stable dopamine medication or never treated with it. Treatment lasts about seven weeks against placebo.",
+      "whatItMeans": "The drug aims to reduce tremor, but no results in people with Parkinson's exist yet. The registry lists June 2027 for completion of the main measure, taken at week 6.",
+      "category": "symptomatic",
+      "goal": "feel-better",
+      "evidence": "regulatory",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov record",
+          "url": "https://clinicaltrials.gov/study/NCT07804615"
+        },
+        {
+          "label": "MedCity News on Vima",
+          "url": "https://medcitynews.com/2026/03/movement-disorders-startup-vima-isolated-dystonia-parkinsons-muscarinic-receptor-neuroscience/"
+        }
+      ]
+    },
+    {
+      "id": "her-096-phase-2-design",
+      "date": "2026-12-22",
+      "title": "Herantis submits EU application for placebo-controlled Phase 2 of HER-096",
+      "summary": "On December 22, Herantis submitted a clinical trial application in the EU to start HERMOD, a Phase 2 study of HER-096, which Herantis says may help restore dopamine nerve cells. About 100 newly diagnosed people not yet taking Parkinson's medication will get HER-096 (300 mg twice weekly under the skin) or a placebo for 36 weeks, then all get HER-096 for 24 weeks, at 15 to 20 sites in six EU countries. The main measure is the Digital Motor Score, a smartphone-based motor test. If authorized, first dosing is expected in the first half of 2027, interim safety and biomarker data in the second half of 2028, and main efficacy results in the first half of 2029.",
+      "whatItMeans": "The release lists sites only in six EU countries and does not mention US plans. In early safety studies the drug was well tolerated, according to Herantis. The trial is designed to test whether it slows the disease, which is not yet known.",
+      "category": "slowing",
+      "goal": "slow-decline",
+      "evidence": "regulatory",
+      "sources": [
+        {
+          "label": "Herantis trial application, Dec 22",
+          "url": "https://www.inderes.fi/releases/herantis-pharma-submits-clinical-trial-application-to-advance-her-096-into-phase-2-efficacy-study-in-parkinsons-disease"
+        },
+        {
+          "label": "Herantis announcement, Nov 5",
+          "url": "https://mfn.se/ind/a/herantis-pharma/herantis-pharma-newly-published-clinical-evidence-validates-her-096-phase-2-study-design-a962e57e"
+        },
+        {
+          "label": "BioSpace reprint of the Dec 22 release",
+          "url": "https://www.biospace.com/press-releases/herantis-pharma-submits-clinical-trial-application-to-advance-her-096-into-phase-2-efficacy-study-in-parkinsons-disease"
+        }
+      ],
+      "updated": "2026-12-25"
+    },
     {
       "id": "fmt-phase-3-ghent",
       "date": "2026-12-21",
@@ -25,6 +71,40 @@
         {
           "label": "Finnish FMT trial (JAMA Neurology 2024)",
           "url": "https://doi.org/10.1001/jamaneurol.2024.2305"
+        }
+      ]
+    },
+    {
+      "id": "blood-proteins-before-diagnosis",
+      "date": "2026-12-16",
+      "updated": "2026-12-28",
+      "title": "Pattern of 13 blood proteins seen years before a Parkinson's diagnosis",
+      "summary": "Researchers found a set of 13 blood proteins that together help tell people with Parkinson's from people without it. In a group from the UK Biobank, a large health study, it picked out 38 of 53 people already diagnosed (72%) and wrongly flagged about 12% of 530 people without Parkinson's. Among 391 people diagnosed later, scores were already higher on average than in people without Parkinson's when blood was taken 9 to 12 years before diagnosis, and the gap was largest in the last 3 years. Each person gave one sample. The study was published in Molecular Neurodegeneration on December 16.",
+      "whatItMeans": "This is a research finding, not a test available to patients. Individual scores overlap too much to tell any one person whether Parkinson's will develop, and most participants had European ancestry, so it needs checking in other groups.",
+      "category": "discovery",
+      "goal": "no-personal-benefit",
+      "evidence": "observational",
+      "sources": [
+        {
+          "label": "Molecular Neurodegeneration, Dec 16, 2026",
+          "url": "https://doi.org/10.1186/s13024-026-01019-y"
+        }
+      ]
+    },
+    {
+      "id": "latin-american-gene-study",
+      "date": "2026-12-14",
+      "updated": "2026-12-28",
+      "title": "Largest Parkinson's gene study in Latin Americans points to a variant rare in Europeans",
+      "summary": "The LARGE-PD group compared the DNA of about 7,600 people, with and without Parkinson's, using data from 11 countries across the Americas and the Caribbean. Four gene regions already known from earlier studies were linked to Parkinson's: SNCA, LRRK2, ITPKB and HIP1R. In ITPKB, the link appeared to be driven mainly by Native American ancestry. One variant there was tied to about 50% higher odds of Parkinson's. It makes up about 20% of gene copies in a Peruvian reference group and is almost absent in Europeans. The study was published in Brain on December 14.",
+      "whatItMeans": "A risk variant raises the odds; it does not mean a person will get Parkinson's. The finding does not change testing or treatment today. The authors call for further studies of what the variant does.",
+      "category": "discovery",
+      "goal": "no-personal-benefit",
+      "evidence": "observational",
+      "sources": [
+        {
+          "label": "Brain, Dec 14, 2026",
+          "url": "https://doi.org/10.1093/brain/awag357"
         }
       ]
     },
@@ -73,9 +153,9 @@
     {
       "id": "neuroderm-wind-down",
       "date": "2026-11-19",
-      "title": "Tanabe Pharma is winding down NeuroDerm, the developer of the ND0612 levodopa pump",
-      "summary": "Tanabe Pharma announced on November 19, 2026 that it will wind down NeuroDerm, its subsidiary in Israel. NeuroDerm developed ND0612, a liquid form of levodopa and carbidopa given under the skin around the clock through a small pump, for people whose medication wears off between doses. The announcement cites a review of business strategy and a focus on the Japanese market. It does not mention ND0612. The FDA has declined to approve ND0612 twice, in May 2024 and October 2025. The European Commission authorized it as Onerji in April 2026.",
-      "whatItMeans": "ND0612 is not approved in the US. The announcement does not say what will happen to its US application or its European approval. The drug is meant for people with wearing-off between doses, not for early Parkinson's.",
+      "title": "Tanabe Pharma to wind down NeuroDerm and halt plans to market its Onerji levodopa pump",
+      "summary": "Tanabe Pharma announced on November 19, 2026 that it will wind down NeuroDerm, its subsidiary in Israel. NeuroDerm developed ND0612, named Onerji in Europe, a liquid form of levodopa and carbidopa given under the skin around the clock through a small pump, for people whose medication wears off between doses. The announcement does not mention the drug, but the company told the trade publication Scrip that it has halted plans to market Onerji, after considering a transfer to another party. The European Commission authorized Onerji in April 2026. The FDA has declined to approve ND0612 twice, in May 2024 and October 2025.",
+      "whatItMeans": "ND0612 is not approved in the US. The announcement does not say what will happen to its European approval. The drug is meant for advanced Parkinson's with wearing-off between doses, not for early Parkinson's.",
       "category": "access",
       "goal": "feel-better",
       "evidence": "regulatory",
@@ -91,9 +171,88 @@
         {
           "label": "Tanabe Pharma release on EU authorization, Apr 30, 2026",
           "url": "https://www.tanabe-pharma.com/en/news/rel_260430/main/0/link/e_rel_260430.pdf"
+        },
+        {
+          "label": "Scrip (trade press) on Onerji, Nov 19, 2026",
+          "url": "https://insights.citeline.com/scrip/tanabe-shuts-down-neuroderm-along-with-approved-parkinsons-drug-UT2OKDVHDRBDFFFRKGWLJ2QV4E/"
         }
       ],
-      "retired": false
+      "retired": false,
+      "updated": "2026-12-28"
+    },
+    {
+      "id": "agent-orange-veterans-study",
+      "date": "2026-11-16",
+      "updated": "2026-12-28",
+      "title": "Agent Orange linked to more Parkinson's in a study of 4.5 million US veterans",
+      "summary": "Researchers followed the medical records of about 4.5 million US veterans of the Vietnam War era for 12.5 years on average. Those who reported exposure to Agent Orange, a herbicide the US military sprayed during the war, were diagnosed with Parkinson's at a 44% higher rate than those who did not. Among the 7,600 with direct or job-related exposure, such as spraying or handling it, the rate was about twice as high as in unexposed veterans. A sleep disorder in which people act out their dreams, and dementia with Lewy bodies, were also more common. The study appeared in JAMA Neurology on November 16.",
+      "whatItMeans": "The study shows a link, not proof of cause: it compared medical records, and exposure was self-reported. It does not change treatment. Veterans with Parkinson's who were exposed to Agent Orange already do not have to prove a connection to their service to be eligible for VA health care and disability compensation.",
+      "category": "discovery",
+      "goal": "no-personal-benefit",
+      "evidence": "observational",
+      "sources": [
+        {
+          "label": "JAMA Neurology, Nov 16, 2026",
+          "url": "https://doi.org/10.1001/jamaneurol.2026.4219"
+        },
+        {
+          "label": "JAMA news summary, Dec 18, 2026",
+          "url": "https://doi.org/10.1001/jama.2026.26131"
+        },
+        {
+          "label": "VA: Parkinson's disease and Agent Orange",
+          "url": "https://www.publichealth.va.gov/exposures/agentorange/conditions/parkinsonsdisease.asp"
+        }
+      ]
+    },
+    {
+      "id": "rexaceract-phase-2-plan",
+      "date": "2026-11-13",
+      "updated": "2026-12-19",
+      "title": "Rexaceract: one-year results without a placebo group; Phase 2 planned for 2027",
+      "summary": "Gain Therapeutics reported one-year results for rexaceract, a pill meant to boost GCase, an enzyme that clears cell waste, from a study in Australia in which everyone knew they took the drug and there was no placebo group. In the 13 people analyzed as planned, the average motor exam score (MDS-UPDRS Part III) was about 2.7 points lower after a year than at the start, after rising above the start at nine months. On December 16 the company reported that GluSph, a fatty substance that builds up when GCase is low, fell in the spinal fluid of all 9 people with paired samples, by a median of 87% at one year. Gain expects to start a redesigned Phase 2 in the first quarter of 2027.",
+      "whatItMeans": "A change this small in 13 people without a comparison group cannot show that the drug slows decline; about 3.25 points on this exam is the smallest change people notice. A fall in a spinal-fluid marker is consistent with the drug acting on its target; it does not show that people do better.",
+      "category": "slowing",
+      "goal": "slow-decline",
+      "evidence": "open-label",
+      "sources": [
+        {
+          "label": "Gain Therapeutics spinal-fluid results (SEC filing), Dec 16",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926137565/tm2632009d1_8k.htm"
+        },
+        {
+          "label": "Gain Therapeutics announcement, November 17",
+          "url": "https://gaintherapeutics.com/newsroom/press-releases/press-releases-2026/gain-therapeutics-presents-clinical-data-from-phase-1b-study-of-rexaceract-and-preclinical-data-from-novel-gcase-modulator-gt-04686/"
+        },
+        {
+          "label": "Congress poster (PDF)",
+          "url": "https://gaintherapeutics.com/wp-content/uploads/2026/11/IAPRD_2026_Phase-1b_Final.pdf"
+        },
+        {
+          "label": "Gain third-quarter results, Nov 10",
+          "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125159/ganx-ex99d1.htm"
+        }
+      ]
+    },
+    {
+      "id": "ro7568282-tarbela-pd-phase-2",
+      "date": "2026-11-11",
+      "title": "Roche opens TARBELA-PD, a Phase 2 trial of an anti-inflammation capsule",
+      "summary": "On November 11, Roche started TARBELA-PD, a Phase 2 trial of RO7568282, an experimental capsule that blocks NLRP3, a protein that switches on inflammation. About 474 people aged 40 to 85 will take the drug or a placebo for at least two years. Participants must have early Parkinson's treated with levodopa alone for at least two months, with no wearing-off or involuntary movements. The main measure is the time until motor symptoms worsen by a confirmed amount.",
+      "whatItMeans": "The trial tests whether the drug slows decline. It is not designed to improve symptoms, and no efficacy results in people exist yet. One US site, in Florida, was open as of November 16, with other sites in Ireland, Poland, the UK, and China.",
+      "category": "slowing",
+      "goal": "slow-decline",
+      "evidence": "regulatory",
+      "sources": [
+        {
+          "label": "ClinicalTrials.gov record",
+          "url": "https://clinicaltrials.gov/study/NCT07781644"
+        },
+        {
+          "label": "Roche study page for patients",
+          "url": "https://forpatients.roche.com/en/trials/neurodegenerative-disorder/pd/a-study-to-test-the-biological-properties-of-ro7568282-and-wheth.html"
+        }
+      ]
     },
     {
       "id": "tj0113-phase-2-china",
@@ -120,26 +279,6 @@
         }
       ],
       "retired": false
-    },
-    {
-      "id": "ro7568282-tarbela-pd-phase-2",
-      "date": "2026-11-11",
-      "title": "Roche opens TARBELA-PD, a Phase 2 trial of an anti-inflammation capsule",
-      "summary": "On November 11, Roche started TARBELA-PD, a Phase 2 trial of RO7568282, an experimental capsule that blocks NLRP3, a protein that switches on inflammation. About 474 people aged 40 to 85 will take the drug or a placebo for at least two years. Participants must have early Parkinson's treated with levodopa alone for at least two months, with no wearing-off or involuntary movements. The main measure is the time until motor symptoms worsen by a confirmed amount.",
-      "whatItMeans": "The trial tests whether the drug slows decline. It is not designed to improve symptoms, and no efficacy results in people exist yet. One US site, in Florida, was open as of November 16, with other sites in Ireland, Poland, the UK, and China.",
-      "category": "slowing",
-      "goal": "slow-decline",
-      "evidence": "regulatory",
-      "sources": [
-        {
-          "label": "ClinicalTrials.gov record",
-          "url": "https://clinicaltrials.gov/study/NCT07781644"
-        },
-        {
-          "label": "Roche study page for patients",
-          "url": "https://forpatients.roche.com/en/trials/neurodegenerative-disorder/pd/a-study-to-test-the-biological-properties-of-ro7568282-and-wheth.html"
-        }
-      ]
     },
     {
       "id": "icer-final-report-tavapadon",
@@ -186,33 +325,69 @@
       ]
     },
     {
-      "id": "juvmo-fda-approval",
-      "date": "2026-09-25",
-      "title": "FDA approves JUVMO (tavapadon), a once-daily pill for Parkinson's",
-      "summary": "On September 25, the FDA approved JUVMO (tavapadon) from AbbVie, the first approved drug that selectively activates the D1 and D5 dopamine receptors. It is approved for adults with Parkinson's and can be taken alone or with levodopa. In two early-Parkinson's trials, it improved the combined daily-activities and motor score (MDS-UPDRS Parts II and III) by about 9 to 12 points more than placebo at 26 weeks. About 5 points on this combined score is the smallest improvement people notice. Common side effects included nausea, headache, and dizziness.",
-      "whatItMeans": "It treats symptoms and has not been shown to slow the disease. It is taken once a day, starting low and raised to 5 to 15 mg.",
-      "category": "regulatory",
-      "goal": "feel-better",
+      "id": "bezisterim-sunrise-pd-results",
+      "date": "2026-10-20",
+      "title": "Bezisterim's motor effect in a small trial falls below the noticeable threshold",
+      "summary": "BioVie presented results from its 57-person, 12-week Phase 2 trial of bezisterim, an anti-inflammation pill, in early Parkinson's not yet treated with levodopa. The trial's main goal was a set of blood inflammation measures. Motor results were reported only for the roughly half of participants with higher platelet counts: the motor exam (MDS-UPDRS Part III) improved by 1.32 points on the drug and worsened by 1.26 points on placebo. The company calls these results exploratory and has not reported the motor result for the full trial.",
+      "whatItMeans": "The difference of about 2.6 points is below the roughly 3.25 points a person can notice. The company says it will use these results to design a possible Phase 3 trial; the drug is not available.",
+      "category": "slowing",
+      "goal": "slow-decline",
       "evidence": "randomized-controlled",
       "sources": [
         {
-          "label": "FDA novel drug approvals 2026",
-          "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
+          "label": "BioVie announcement (PDF)",
+          "url": "https://s205.q4cdn.com/104783765/files/doc_news/BioVie-Presents-Data-on-Bezisterim-in-Parkinsons-Disease-at-the-2026-American-Neurological-Association-Annual-Meeting-2026.pdf"
         },
         {
-          "label": "AbbVie announcement, Sept 28",
-          "url": "https://news.abbvie.com/2026-09-28-U-S-FDA-Approves-AbbVies-JUVMO-TM-tavapadon-for-Parkinsons-Disease"
+          "label": "ClinicalTrials.gov record",
+          "url": "https://clinicaltrials.gov/study/NCT06757010"
+        }
+      ]
+    },
+    {
+      "id": "xs411-phase-1-results",
+      "date": "2026-10-18",
+      "title": "Donor-derived stem-cell therapy XS411: early results in China and an FDA designation",
+      "summary": "XellSmart reported on October 18 that its Phase I trial of XS411, dopamine-producing cells made from donor induced pluripotent stem cells and implanted in the brain, found no dose-limiting or treatment-related serious side effects in nine people with moderate-to-advanced Parkinson's in China. The company reports that motor scores measured off medication improved by more than 30 points on average at six months. Everyone knew they were treated, and there was no comparison group. On December 7 it announced FDA RMAT designation, a program that can speed development of regenerative therapies. A second Phase II, single-arm with 40 people, has been registered; no sites are listed yet.",
+      "whatItMeans": "Uncontrolled results often shrink when a therapy is tested against a comparison group. RMAT designation is not an approval and does not show that the therapy works. All results so far come from China, and no US enrollment has been reported.",
+      "category": "regenerative",
+      "goal": "restore-function-unproven",
+      "evidence": "uncontrolled",
+      "sources": [
+        {
+          "label": "XellSmart RMAT announcement, Dec 7",
+          "url": "https://www.prnewswire.com/news-releases/xellsmarts-xs411-receives-fda-rmat-designation-marking-a-new-milestone-in-the-global-clinical-development-of-ipsc-derived-cell-therapy-for-parkinsons-disease-302958860.html"
         },
         {
-          "label": "JUVMO prescribing information",
-          "url": "https://www.rxabbvie.com/pdf/juvmo_pi.pdf"
+          "label": "XellSmart announcement",
+          "url": "https://www.prnewswire.com/news-releases/new-progress--xellsmart-unveiled-phase-i-results-of-off-the-shelf-parkinsons-disease-cell-therapy-at-mds--completed-blinded-phase-ii-enrollment-302911915.html"
         },
         {
-          "label": "Smallest noticeable change (Makkos 2018)",
-          "url": "https://doi.org/10.1002/mds.27303"
+          "label": "ClinicalTrials.gov record, Phase II (NCT07981090)",
+          "url": "https://clinicaltrials.gov/study/NCT07981090"
         }
       ],
-      "updated": "2026-12-22"
+      "updated": "2026-12-19"
+    },
+    {
+      "id": "mtx325-phase-1b-starts",
+      "date": "2026-10-15",
+      "title": "Phase 1b trial of MTX325, a pill aimed at damaged mitochondria, begins outside the US",
+      "summary": "Mission Therapeutics announced on October 15 that it had dosed the first person with Parkinson's in its Phase 1b trial of MTX325, in Liverpool, UK. The pill blocks USP30, an enzyme that slows the removal of damaged mitochondria (the cell's power plants). The study plans to enroll 36 people aged 40 to 75 with mild to moderate Parkinson's in the UK, Europe, and Australia, and tests safety and biological effects rather than benefit.",
+      "whatItMeans": "There are no US sites. Results are expected in late 2027.",
+      "category": "slowing",
+      "goal": "slow-decline",
+      "evidence": "regulatory",
+      "sources": [
+        {
+          "label": "Mission Therapeutics announcement",
+          "url": "https://missiontherapeutics.com/mission-therapeutics-doses-first-parkinsons-patient-in-phase-1b-study-of-potential-disease-modifying-treatment-mtx325/"
+        },
+        {
+          "label": "ClinicalTrials.gov record",
+          "url": "https://clinicaltrials.gov/study/NCT07630545"
+        }
+      ]
     },
     {
       "id": "solengepras-arise-phase-3",
@@ -243,24 +418,33 @@
       ]
     },
     {
-      "id": "bezisterim-sunrise-pd-results",
-      "date": "2026-10-20",
-      "title": "Bezisterim's motor effect in a small trial falls below the noticeable threshold",
-      "summary": "BioVie presented results from its 57-person, 12-week Phase 2 trial of bezisterim, an anti-inflammation pill, in early Parkinson's not yet treated with levodopa. The trial's main goal was a set of blood inflammation measures. Motor results were reported only for the roughly half of participants with higher platelet counts: the motor exam (MDS-UPDRS Part III) improved by 1.32 points on the drug and worsened by 1.26 points on placebo. The company calls these results exploratory and has not reported the motor result for the full trial.",
-      "whatItMeans": "The difference of about 2.6 points is below the roughly 3.25 points a person can notice. The company says it will use these results to design a possible Phase 3 trial; the drug is not available.",
-      "category": "slowing",
-      "goal": "slow-decline",
+      "id": "juvmo-fda-approval",
+      "date": "2026-09-25",
+      "title": "FDA approves JUVMO (tavapadon), a once-daily pill for Parkinson's",
+      "summary": "On September 25, the FDA approved JUVMO (tavapadon) from AbbVie, the first approved drug that selectively activates the D1 and D5 dopamine receptors. It is approved for adults with Parkinson's and can be taken alone or with levodopa. In two early-Parkinson's trials, it improved the combined daily-activities and motor score (MDS-UPDRS Parts II and III) by about 9 to 12 points more than placebo at 26 weeks. About 5 points on this combined score is the smallest improvement people notice. Common side effects included nausea, headache, and dizziness.",
+      "whatItMeans": "It treats symptoms and has not been shown to slow the disease. It is taken once a day, starting low and raised to 5 to 15 mg.",
+      "category": "regulatory",
+      "goal": "feel-better",
       "evidence": "randomized-controlled",
       "sources": [
         {
-          "label": "BioVie announcement (PDF)",
-          "url": "https://s205.q4cdn.com/104783765/files/doc_news/BioVie-Presents-Data-on-Bezisterim-in-Parkinsons-Disease-at-the-2026-American-Neurological-Association-Annual-Meeting-2026.pdf"
+          "label": "FDA novel drug approvals 2026",
+          "url": "https://www.fda.gov/drugs/novel-drug-approvals-fda/novel-drug-approvals-2026"
         },
         {
-          "label": "ClinicalTrials.gov record",
-          "url": "https://clinicaltrials.gov/study/NCT06757010"
+          "label": "AbbVie announcement, Sept 28",
+          "url": "https://news.abbvie.com/2026-09-28-U-S-FDA-Approves-AbbVies-JUVMO-TM-tavapadon-for-Parkinsons-Disease"
+        },
+        {
+          "label": "JUVMO prescribing information",
+          "url": "https://www.rxabbvie.com/pdf/juvmo_pi.pdf"
+        },
+        {
+          "label": "Smallest noticeable change (Makkos 2018)",
+          "url": "https://doi.org/10.1002/mds.27303"
         }
-      ]
+      ],
+      "updated": "2026-12-22"
     },
     {
       "id": "aci-7104-vaccine-part-1",
@@ -286,150 +470,6 @@
           "url": "https://ir.acimmune.com/news-releases/news-release-details/ac-immune-reports-strongly-selective-binding-antibodies"
         }
       ]
-    },
-    {
-      "id": "rexaceract-phase-2-plan",
-      "date": "2026-11-13",
-      "updated": "2026-12-19",
-      "title": "Rexaceract: one-year results without a placebo group; Phase 2 planned for 2027",
-      "summary": "Gain Therapeutics reported one-year results for rexaceract, a pill meant to boost GCase, an enzyme that clears cell waste, from a study in Australia in which everyone knew they took the drug and there was no placebo group. In the 13 people analyzed as planned, the average motor exam score (MDS-UPDRS Part III) was about 2.7 points lower after a year than at the start, after rising above the start at nine months. On December 16 the company reported that GluSph, a fatty substance that builds up when GCase is low, fell in the spinal fluid of all 9 people with paired samples, by a median of 87% at one year. Gain expects to start a redesigned Phase 2 in the first quarter of 2027.",
-      "whatItMeans": "A change this small in 13 people without a comparison group cannot show that the drug slows decline; about 3.25 points on this exam is the smallest change people notice. A fall in a spinal-fluid marker is consistent with the drug acting on its target; it does not show that people do better.",
-      "category": "slowing",
-      "goal": "slow-decline",
-      "evidence": "open-label",
-      "sources": [
-        {
-          "label": "Gain Therapeutics spinal-fluid results (SEC filing), Dec 16",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926137565/tm2632009d1_8k.htm"
-        },
-        {
-          "label": "Gain Therapeutics announcement, November 17",
-          "url": "https://gaintherapeutics.com/newsroom/press-releases/press-releases-2026/gain-therapeutics-presents-clinical-data-from-phase-1b-study-of-rexaceract-and-preclinical-data-from-novel-gcase-modulator-gt-04686/"
-        },
-        {
-          "label": "Congress poster (PDF)",
-          "url": "https://gaintherapeutics.com/wp-content/uploads/2026/11/IAPRD_2026_Phase-1b_Final.pdf"
-        },
-        {
-          "label": "Gain third-quarter results, Nov 10",
-          "url": "https://www.sec.gov/Archives/edgar/data/1819411/000110465926125159/ganx-ex99d1.htm"
-        }
-      ]
-    },
-    {
-      "id": "her-096-phase-2-design",
-      "date": "2026-11-05",
-      "title": "HER-096 Phase 2 design extended to nine months of placebo comparison",
-      "summary": "Herantis said on November 5 that its planned Phase 2 trial (HERMOD) of HER-096, a twice-weekly injection under the skin meant to protect dopamine nerve cells, will compare the drug with placebo for nine months instead of six, followed by six months in which everyone receives the drug. About 100 recently diagnosed people not yet taking Parkinson's medication will take part, with a smartphone-based motor score as the main measure. In November and December the company raised about 15 million euros in a share issue for the trial, part of it due in September 2027. First dosing is expected in the first half of 2027, subject to financing and approvals.",
-      "whatItMeans": "Sites are planned in Europe; no US sites have been announced. The drug has passed early safety testing, and whether it slows the disease is unknown.",
-      "category": "slowing",
-      "goal": "slow-decline",
-      "evidence": "regulatory",
-      "sources": [
-        {
-          "label": "Herantis share issue results, Nov 25",
-          "url": "https://www.inderes.dk/en/releases/inside-information-herantis-pharma-announces-the-results-of-its-directed-share-issue-raising-eur-15-million"
-        },
-        {
-          "label": "Herantis announcement, Nov 5",
-          "url": "https://mfn.se/ind/a/herantis-pharma/herantis-pharma-newly-published-clinical-evidence-validates-her-096-phase-2-study-design-a962e57e"
-        },
-        {
-          "label": "Herantis new shares registered, Dec 17",
-          "url": "https://www.inderes.dk/en/releases/herantis-pharma-plc-12030795-new-shares-registered-with-the-trade-register"
-        },
-        {
-          "label": "Herantis study design, Jun 2",
-          "url": "https://www.inderes.fi/en/releases/herantis-reports-positive-fda-feedback-and-finalizes-phase-2a-study-design-for-her-096-1"
-        }
-      ],
-      "updated": "2026-12-19"
-    },
-    {
-      "id": "xs411-phase-1-results",
-      "date": "2026-10-18",
-      "title": "Donor-derived stem-cell therapy XS411: early results in China and an FDA designation",
-      "summary": "XellSmart reported on October 18 that its Phase I trial of XS411, dopamine-producing cells made from donor induced pluripotent stem cells and implanted in the brain, found no dose-limiting or treatment-related serious side effects in nine people with moderate-to-advanced Parkinson's in China. The company reports that motor scores measured off medication improved by more than 30 points on average at six months. Everyone knew they were treated, and there was no comparison group. On December 7 it announced FDA RMAT designation, a program that can speed development of regenerative therapies. A second Phase II, single-arm with 40 people, has been registered; no sites are listed yet.",
-      "whatItMeans": "Uncontrolled results often shrink when a therapy is tested against a comparison group. RMAT designation is not an approval and does not show that the therapy works. All results so far come from China, and no US enrollment has been reported.",
-      "category": "regenerative",
-      "goal": "restore-function-unproven",
-      "evidence": "uncontrolled",
-      "sources": [
-        {
-          "label": "XellSmart RMAT announcement, Dec 7",
-          "url": "https://www.prnewswire.com/news-releases/xellsmarts-xs411-receives-fda-rmat-designation-marking-a-new-milestone-in-the-global-clinical-development-of-ipsc-derived-cell-therapy-for-parkinsons-disease-302958860.html"
-        },
-        {
-          "label": "XellSmart announcement",
-          "url": "https://www.prnewswire.com/news-releases/new-progress--xellsmart-unveiled-phase-i-results-of-off-the-shelf-parkinsons-disease-cell-therapy-at-mds--completed-blinded-phase-ii-enrollment-302911915.html"
-        },
-        {
-          "label": "ClinicalTrials.gov record, Phase II (NCT07981090)",
-          "url": "https://clinicaltrials.gov/study/NCT07981090"
-        }
-      ],
-      "updated": "2026-12-19"
-    },
-    {
-      "id": "arv-102-phase-1-data",
-      "date": "2026-10-07",
-      "title": "Early study of ARV-102, a pill that breaks down LRRK2, reports biomarker changes",
-      "summary": "Arvinas presented final Phase 1 results at the MDS Congress on October 7 for ARV-102, a pill designed to break down LRRK2, a protein that is overactive in some Parkinson's. In 24 people with Parkinson's who took the drug or a placebo for 28 days, ARV-102 lowered LRRK2 in spinal fluid, shifted markers of inflammation and nerve-cell health, and improved a measure of eye movement. The study was not designed to test whether symptoms improve.",
-      "whatItMeans": "These are short-term biomarker results. The company's next planned trial is in a different disease, progressive supranuclear palsy, in Europe and the UK in 2027; its US application is on hold, and no further Parkinson's trial has been announced.",
-      "category": "slowing",
-      "goal": "slow-decline",
-      "evidence": "randomized-controlled",
-      "sources": [
-        {
-          "label": "Arvinas announcement",
-          "url": "https://finviz.com/news/399696/arvinas-shares-novel-oculomotor-and-biomarker-data-from-phase-1-clinical-trial-of-arv-102-in-patients-with-parkinsons-disease"
-        },
-        {
-          "label": "Arvinas third-quarter 2026 update",
-          "url": "https://finviz.com/news/414061/arvinas-reports-third-quarter-2026-financial-results-and-provides-corporate-update"
-        }
-      ]
-    },
-    {
-      "id": "mtx325-phase-1b-starts",
-      "date": "2026-10-15",
-      "title": "Phase 1b trial of MTX325, a pill aimed at damaged mitochondria, begins outside the US",
-      "summary": "Mission Therapeutics announced on October 15 that it had dosed the first person with Parkinson's in its Phase 1b trial of MTX325, in Liverpool, UK. The pill blocks USP30, an enzyme that slows the removal of damaged mitochondria (the cell's power plants). The study plans to enroll 36 people aged 40 to 75 with mild to moderate Parkinson's in the UK, Europe, and Australia, and tests safety and biological effects rather than benefit.",
-      "whatItMeans": "There are no US sites. Results are expected in late 2027.",
-      "category": "slowing",
-      "goal": "slow-decline",
-      "evidence": "regulatory",
-      "sources": [
-        {
-          "label": "Mission Therapeutics announcement",
-          "url": "https://missiontherapeutics.com/mission-therapeutics-doses-first-parkinsons-patient-in-phase-1b-study-of-potential-disease-modifying-treatment-mtx325/"
-        },
-        {
-          "label": "ClinicalTrials.gov record",
-          "url": "https://clinicaltrials.gov/study/NCT07630545"
-        }
-      ]
-    },
-    {
-      "id": "vista-pd-tremor-trial-sites",
-      "date": "2026-10-27",
-      "title": "Vista PD, a tremor-focused drug trial, now enrolling in seven states",
-      "summary": "Vima Therapeutics' Phase 2 trial of VIM0423, a pill that pairs an older anticholinergic tremor drug with a second ingredient meant to reduce its side effects, is enrolling in California, Florida, Georgia, Michigan, Ohio, Tennessee and Texas, with sites in 9 more states listed but not yet open. It enrolls adults 18 to 65 whose Parkinson's includes tremor, either on stable dopamine medication or never treated with it. Treatment lasts about seven weeks against placebo, with the main measure at week 6.",
-      "whatItMeans": "The drug aims to reduce tremor, but no results in people with Parkinson's exist yet. The registry lists June 2027 for primary completion.",
-      "category": "symptomatic",
-      "goal": "feel-better",
-      "evidence": "regulatory",
-      "sources": [
-        {
-          "label": "ClinicalTrials.gov record",
-          "url": "https://clinicaltrials.gov/study/NCT07804615"
-        },
-        {
-          "label": "MedCity News on Vima",
-          "url": "https://medcitynews.com/2026/03/movement-disorders-startup-vima-isolated-dystonia-parkinsons-muscarinic-receptor-neuroscience/"
-        }
-      ],
-      "updated": "2026-12-19"
     }
   ],
   "trials": [
@@ -457,7 +497,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-11-01",
       "completionDate": "2028-09-30",
       "url": "https://clinicaltrials.gov/study/NCT06976268",
@@ -509,7 +549,7 @@
         "WV"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-12-01",
       "completionDate": "2031-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07174310",
@@ -517,7 +557,7 @@
       "intervention": "Monthly intravenous antibody (prasinezumab) or placebo",
       "kind": "drug",
       "goal": "slow-decline",
-      "whoFor": "Ages 50 to 85, early Parkinson's (Hoehn and Yahr stage 1 or 2 off medication) treated with levodopa alone, no wearing-off or involuntary movements, weight 40 to 110 kg.",
+      "whoFor": "Ages 50 to 85, early Parkinson's (Hoehn and Yahr stage 1 or 2 off medication) treated with levodopa alone, no wearing-off or involuntary movements, weight 40 to 110 kg, body mass index 18 to 34.",
       "ageMin": 50,
       "ageMax": 85,
       "medicationStatus": "treated",
@@ -527,13 +567,13 @@
     },
     {
       "nct": "NCT07781644",
-      "phase": "Phase 2",
+      "phase": "Phase 1/2",
       "sponsor": "Roche",
       "recruitingStates": [
         "FL"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-12-01",
       "completionDate": "2032-04-15",
       "url": "https://clinicaltrials.gov/study/NCT07781644",
@@ -585,7 +625,7 @@
         "WI"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-08-01",
       "completionDate": "2028-06-30",
       "url": "https://clinicaltrials.gov/study/NCT06680830",
@@ -606,26 +646,26 @@
       "phase": "Phase 2",
       "sponsor": "Vima Therapeutics",
       "recruitingStates": [
+        "AZ",
         "CA",
         "FL",
         "GA",
+        "MD",
         "MI",
+        "NC",
         "OH",
         "TN",
-        "TX"
-      ],
-      "pendingStates": [
-        "AZ",
-        "CT",
-        "KS",
-        "MD",
-        "NC",
-        "NM",
-        "NY",
+        "TX",
         "VA",
         "WA"
       ],
-      "lastVerified": "2026-12-22",
+      "pendingStates": [
+        "CT",
+        "KS",
+        "NM",
+        "NY"
+      ],
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-08-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07804615",
@@ -654,7 +694,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-12-01",
       "completionDate": "2027-03-31",
       "url": "https://clinicaltrials.gov/study/NCT07005180",
@@ -662,7 +702,7 @@
       "intervention": "Oral liquid (HBI-002) or placebo, daily for 14 days",
       "kind": "drug",
       "goal": "no-personal-benefit",
-      "whoFor": "Ages 40 to 80, diagnosed within 5 years, Hoehn and Yahr 3 or lower, stable levodopa of at least 100 mg three times a day, non-smoker for 5 years, weight 60 to 110 kg, no diabetes, a study partner at home, living within 100 miles of the site. Includes a spinal tap.",
+      "whoFor": "Ages 40 to 80, diagnosed within 5 years, Hoehn and Yahr 3 or lower, stable levodopa of at least 100 mg three times a day or an equivalent dose, non-smoker for 5 years in a smoke-free home, weight 60 to 110 kg, no diabetes, a study partner at home, within 100 miles of the site. Includes a spinal tap.",
       "ageMin": 40,
       "ageMax": 80,
       "medicationStatus": "treated",
@@ -678,7 +718,7 @@
         "CA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-07-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07142044",
@@ -702,7 +742,7 @@
         "DC"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-11-01",
       "completionDate": "2029-06-01",
       "url": "https://clinicaltrials.gov/study/NCT07592767",
@@ -732,7 +772,7 @@
         "IL",
         "PA"
       ],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-10-01",
       "completionDate": "2030-07-23",
       "url": "https://clinicaltrials.gov/study/NCT06565195",
@@ -761,7 +801,7 @@
       "pendingStates": [
         "WA"
       ],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-10-01",
       "completionDate": "2028-10-31",
       "url": "https://clinicaltrials.gov/study/NCT06809400",
@@ -788,7 +828,7 @@
         "NY"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-11-01",
       "completionDate": "2026-12-31",
       "url": "https://clinicaltrials.gov/study/NCT07207122",
@@ -837,7 +877,7 @@
         "MA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-03-01",
       "completionDate": "2027-11-30",
       "url": "https://clinicaltrials.gov/study/NCT05268887",
@@ -861,7 +901,7 @@
         "OH"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-10-01",
       "completionDate": "2028-12-31",
       "url": "https://clinicaltrials.gov/study/NCT06442033",
@@ -887,7 +927,7 @@
         "UT"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-08-01",
       "completionDate": "2029-02-28",
       "url": "https://clinicaltrials.gov/study/NCT07705373",
@@ -911,7 +951,7 @@
         "TX"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-05-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07221266",
@@ -935,7 +975,7 @@
         "OR"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-05-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT05680597",
@@ -943,7 +983,7 @@
       "intervention": "Home balance exercises (Agility Boot Camp), 3 times a week for 4 weeks, led by video or self-guided",
       "kind": "exercise",
       "goal": "feel-better",
-      "whoFor": "Ages 55 to 85, Hoehn and Yahr stage 1 to 3, responsive to levodopa, able to stand and walk without a cane or walker, able to exercise and follow directions, no dementia. Assessments are in person in Portland, Oregon.",
+      "whoFor": "Ages 55 to 85, Hoehn and Yahr stage 1 to 3, responsive to levodopa, able to stand and walk without a cane or walker, able to exercise and follow directions, no dementia. The study site is in Portland, Oregon; some assessments are virtual.",
       "ageMin": 55,
       "ageMax": 85,
       "medicationStatus": "treated",
@@ -990,7 +1030,7 @@
       "pendingStates": [
         "ME"
       ],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-09-01",
       "completionDate": "2027-07-01",
       "url": "https://clinicaltrials.gov/study/NCT04994015",
@@ -998,13 +1038,13 @@
       "intervention": "Genetic testing for 7 Parkinson's genes, with results and genetic counseling",
       "kind": "observational",
       "goal": "no-personal-benefit",
-      "whoFor": "Adults 18 and older with Parkinson's who want to receive results for GBA1, LRRK2, and 5 other Parkinson's genes. Enrollment is at clinical sites or from home, with online sign-up and a mailed blood-collection kit.",
+      "whoFor": "Adults 18 and older with Parkinson's who want to receive results for GBA1, LRRK2, and 5 other Parkinson's genes. Enrollment is through participating clinical sites. Some sites may mail a blood-collection kit for use at home.",
       "ageMin": 18,
       "ageMax": null,
       "medicationStatus": "either",
       "genotypeRequired": null,
       "maxYearsSinceDiagnosis": null,
-      "remote": true
+      "remote": false
     },
     {
       "nct": "NCT04477785",
@@ -1032,7 +1072,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "registryVerified": "2026-10-01",
       "completionDate": "2033-12-31",
       "url": "https://clinicaltrials.gov/study/NCT04477785",
@@ -1056,7 +1096,7 @@
         "CO"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-22",
+      "lastVerified": "2026-12-28",
       "url": "https://clinicaltrials.gov/study/NCT07949721",
       "title": "Remote high-intensity strength training and sleep",
       "intervention": "High-intensity strength exercise over Zoom, 3 sessions a week for 12 weeks, partly supervised by a physical therapist",
