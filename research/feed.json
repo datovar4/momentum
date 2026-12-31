@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-28",
-  "lastUpdated": "2026-12-28",
-  "approvedAt": "2026-12-28",
+  "lastChecked": "2026-12-31",
+  "lastUpdated": "2026-12-31",
+  "approvedAt": "2026-12-31",
   "news": [
     {
       "id": "vista-pd-tremor-trial-sites",
@@ -497,7 +497,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-11-01",
       "completionDate": "2028-09-30",
       "url": "https://clinicaltrials.gov/study/NCT06976268",
@@ -549,12 +549,12 @@
         "WV"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-12-01",
       "completionDate": "2031-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07174310",
       "title": "PARAISO: prasinezumab antibody infusions in early Parkinson's on levodopa",
-      "intervention": "Monthly intravenous antibody (prasinezumab) or placebo",
+      "intervention": "Intravenous antibody (prasinezumab) or placebo",
       "kind": "drug",
       "goal": "slow-decline",
       "whoFor": "Ages 50 to 85, early Parkinson's (Hoehn and Yahr stage 1 or 2 off medication) treated with levodopa alone, no wearing-off or involuntary movements, weight 40 to 110 kg, body mass index 18 to 34.",
@@ -573,7 +573,7 @@
         "FL"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-12-01",
       "completionDate": "2032-04-15",
       "url": "https://clinicaltrials.gov/study/NCT07781644",
@@ -625,7 +625,7 @@
         "WI"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-08-01",
       "completionDate": "2028-06-30",
       "url": "https://clinicaltrials.gov/study/NCT06680830",
@@ -633,7 +633,7 @@
       "intervention": "Oral pill (LRRK2 inhibitor, NEU-411) or placebo",
       "kind": "drug",
       "goal": "slow-decline",
-      "whoFor": "Ages 40 to 80, mild Parkinson's (modified Hoehn and Yahr 1 to 2.5), and a positive result on the sponsor's genetic screening test for LRRK2-driven Parkinson's, run at screening. A LRRK2 mutation is not required.",
+      "whoFor": "Ages 40 to 80, mild Parkinson's (modified Hoehn and Yahr 1 to 2.5), and a positive result on the study's DNA test for LRRK2-driven Parkinson's, run at screening. The sponsor says the test can also be positive in people without a rare inherited LRRK2 mutation.",
       "ageMin": 40,
       "ageMax": 80,
       "medicationStatus": "either",
@@ -665,7 +665,7 @@
         "NM",
         "NY"
       ],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-08-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07804615",
@@ -694,7 +694,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-12-01",
       "completionDate": "2027-03-31",
       "url": "https://clinicaltrials.gov/study/NCT07005180",
@@ -702,7 +702,7 @@
       "intervention": "Oral liquid (HBI-002) or placebo, daily for 14 days",
       "kind": "drug",
       "goal": "no-personal-benefit",
-      "whoFor": "Ages 40 to 80, diagnosed within 5 years, Hoehn and Yahr 3 or lower, stable levodopa of at least 100 mg three times a day or an equivalent dose, non-smoker for 5 years in a smoke-free home, weight 60 to 110 kg, no diabetes, a study partner at home, within 100 miles of the site. Includes a spinal tap.",
+      "whoFor": "Ages 40 to 80, diagnosed within 5 years, Hoehn and Yahr 3 or lower, stable levodopa of at least 100 mg three times a day or equivalent, non-smoker for 5 years in a smoke-free home, weight 60 to 110 kg, no diabetes, a study partner at home, within 100 miles of the site. Must be fit for a spinal tap.",
       "ageMin": 40,
       "ageMax": 80,
       "medicationStatus": "treated",
@@ -718,7 +718,7 @@
         "CA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-07-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07142044",
@@ -726,7 +726,7 @@
       "intervention": "Oral pill (EC5026) or placebo",
       "kind": "drug",
       "goal": "no-personal-benefit",
-      "whoFor": "Ages 50 to 80, Hoehn and Yahr below stage 3 off medication, stable levodopa for at least 30 days. Excludes a family history of Parkinson's starting before age 50 and known genetic causes.",
+      "whoFor": "Ages 50 to 80, Hoehn and Yahr below stage 3 off medication, stable levodopa for at least 30 days. Excludes a family history of Parkinson's starting before age 50 and known genetic causes. The study includes spinal-fluid tests.",
       "ageMin": 50,
       "ageMax": 80,
       "medicationStatus": "treated",
@@ -742,7 +742,7 @@
         "DC"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-11-01",
       "completionDate": "2029-06-01",
       "url": "https://clinicaltrials.gov/study/NCT07592767",
@@ -772,7 +772,7 @@
         "IL",
         "PA"
       ],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-10-01",
       "completionDate": "2030-07-23",
       "url": "https://clinicaltrials.gov/study/NCT06565195",
@@ -801,7 +801,7 @@
       "pendingStates": [
         "WA"
       ],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-10-01",
       "completionDate": "2028-10-31",
       "url": "https://clinicaltrials.gov/study/NCT06809400",
@@ -809,7 +809,7 @@
       "intervention": "Intravenous (IV) infusions of LY4006896 or placebo",
       "kind": "drug",
       "goal": "no-personal-benefit",
-      "whoFor": "Parkinson's part: ages 40 to 85, either untreated and not expected to need treatment for 52 weeks, or on stable dopamine medication for 90 days; MoCA 24 or higher. Healthy volunteers enroll in a separate part.",
+      "whoFor": "Parkinson's part: ages 40 to 85, either untreated and not expected to need treatment for 52 weeks, or on stable dopamine medication for 90 days; MoCA 24 or higher. Excludes deep brain stimulation and continuous-infusion Parkinson's medicines. Healthy volunteers enroll in a separate part.",
       "ageMin": 40,
       "ageMax": 85,
       "medicationStatus": "either",
@@ -828,7 +828,7 @@
         "NY"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-11-01",
       "completionDate": "2026-12-31",
       "url": "https://clinicaltrials.gov/study/NCT07207122",
@@ -877,7 +877,7 @@
         "MA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-03-01",
       "completionDate": "2027-11-30",
       "url": "https://clinicaltrials.gov/study/NCT05268887",
@@ -901,7 +901,7 @@
         "OH"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-10-01",
       "completionDate": "2028-12-31",
       "url": "https://clinicaltrials.gov/study/NCT06442033",
@@ -909,7 +909,7 @@
       "intervention": "High-intensity stationary cycling classes (Pedaling for Parkinson's)",
       "kind": "exercise",
       "goal": "slow-decline",
-      "whoFor": "Adults with Parkinson's, Hoehn and Yahr stage 1 to 3, on stable Parkinson's medication, able to get on and off a stationary bike, with transportation to a community exercise site and a smartphone.",
+      "whoFor": "Adults with Parkinson's, Hoehn and Yahr stage 1 to 3, on stable Parkinson's medication, able to use a stationary bike, with a smartphone and transportation to the site. Excludes deep brain stimulation, focused ultrasound, current heart arrhythmia, and people in a disease-modifying trial.",
       "ageMin": 18,
       "ageMax": null,
       "medicationStatus": "treated",
@@ -927,7 +927,7 @@
         "UT"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-08-01",
       "completionDate": "2029-02-28",
       "url": "https://clinicaltrials.gov/study/NCT07705373",
@@ -935,7 +935,7 @@
       "intervention": "Self-directed community walking with a music-based device (MR-005), 4 days a week for 12 weeks",
       "kind": "exercise",
       "goal": "feel-better",
-      "whoFor": "Ages 40 and older, modified Hoehn and Yahr 1 to 3, stable Parkinson's medication for 2 weeks, able to walk 10 minutes without help (assistive devices allowed). Not for people already walking at moderate intensity 30+ minutes 3 times a week, in gait therapy, or falling weekly.",
+      "whoFor": "Ages 40 and older, modified Hoehn and Yahr 1 to 3, stable Parkinson's medication for 2 weeks, able to walk 10 minutes without help (assistive devices allowed). Not for people already walking at moderate intensity 30+ minutes 3 times a week, in gait therapy, or falling more than once a week.",
       "ageMin": 40,
       "ageMax": null,
       "medicationStatus": "treated",
@@ -951,7 +951,7 @@
         "TX"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-05-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07221266",
@@ -975,7 +975,7 @@
         "OR"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-05-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT05680597",
@@ -1030,7 +1030,7 @@
       "pendingStates": [
         "ME"
       ],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-09-01",
       "completionDate": "2027-07-01",
       "url": "https://clinicaltrials.gov/study/NCT04994015",
@@ -1072,7 +1072,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "registryVerified": "2026-10-01",
       "completionDate": "2033-12-31",
       "url": "https://clinicaltrials.gov/study/NCT04477785",
@@ -1080,7 +1080,7 @@
       "intervention": "Observation only: visits, brain imaging, and blood and spinal-fluid samples",
       "kind": "observational",
       "goal": "no-personal-benefit",
-      "whoFor": "Ages 30 and older, diagnosed within 2 years, Hoehn and Yahr stage 1 or 2, no Parkinson's medication in the past 60 days and none expected for 6 months, with an eligible DaT brain scan.",
+      "whoFor": "Main group: ages 30 and older, diagnosed within 2 years, Hoehn and Yahr stage 1 or 2, no Parkinson's medication in the past 60 days and none expected for 6 months. People with certain gene variants (LRRK2, GBA1, SNCA, or rarer ones) join under different rules. All need an eligible DaT brain scan.",
       "ageMin": 30,
       "ageMax": null,
       "medicationStatus": "untreated",
@@ -1096,7 +1096,7 @@
         "CO"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-28",
+      "lastVerified": "2026-12-31",
       "url": "https://clinicaltrials.gov/study/NCT07949721",
       "title": "Remote high-intensity strength training and sleep",
       "intervention": "High-intensity strength exercise over Zoom, 3 sessions a week for 12 weeks, partly supervised by a physical therapist",
