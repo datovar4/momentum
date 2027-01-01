@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "lastChecked": "2026-12-31",
+  "lastChecked": "2027-01-01",
   "lastUpdated": "2026-12-31",
-  "approvedAt": "2026-12-31",
+  "approvedAt": "2027-01-01",
   "news": [
     {
       "id": "vista-pd-tremor-trial-sites",
@@ -497,7 +497,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-11-01",
       "completionDate": "2028-09-30",
       "url": "https://clinicaltrials.gov/study/NCT06976268",
@@ -549,7 +549,7 @@
         "WV"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-12-01",
       "completionDate": "2031-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07174310",
@@ -573,7 +573,7 @@
         "FL"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-12-01",
       "completionDate": "2032-04-15",
       "url": "https://clinicaltrials.gov/study/NCT07781644",
@@ -625,7 +625,7 @@
         "WI"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-08-01",
       "completionDate": "2028-06-30",
       "url": "https://clinicaltrials.gov/study/NCT06680830",
@@ -665,7 +665,7 @@
         "NM",
         "NY"
       ],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-08-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07804615",
@@ -694,7 +694,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-12-01",
       "completionDate": "2027-03-31",
       "url": "https://clinicaltrials.gov/study/NCT07005180",
@@ -718,7 +718,7 @@
         "CA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-07-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07142044",
@@ -742,7 +742,7 @@
         "DC"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-11-01",
       "completionDate": "2029-06-01",
       "url": "https://clinicaltrials.gov/study/NCT07592767",
@@ -772,7 +772,7 @@
         "IL",
         "PA"
       ],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-10-01",
       "completionDate": "2030-07-23",
       "url": "https://clinicaltrials.gov/study/NCT06565195",
@@ -801,7 +801,7 @@
       "pendingStates": [
         "WA"
       ],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-10-01",
       "completionDate": "2028-10-31",
       "url": "https://clinicaltrials.gov/study/NCT06809400",
@@ -828,7 +828,7 @@
         "NY"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-11-01",
       "completionDate": "2026-12-31",
       "url": "https://clinicaltrials.gov/study/NCT07207122",
@@ -877,7 +877,7 @@
         "MA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-03-01",
       "completionDate": "2027-11-30",
       "url": "https://clinicaltrials.gov/study/NCT05268887",
@@ -901,7 +901,7 @@
         "OH"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-10-01",
       "completionDate": "2028-12-31",
       "url": "https://clinicaltrials.gov/study/NCT06442033",
@@ -927,7 +927,7 @@
         "UT"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-08-01",
       "completionDate": "2029-02-28",
       "url": "https://clinicaltrials.gov/study/NCT07705373",
@@ -951,7 +951,7 @@
         "TX"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-05-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT07221266",
@@ -975,7 +975,7 @@
         "OR"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-05-01",
       "completionDate": "2027-06-30",
       "url": "https://clinicaltrials.gov/study/NCT05680597",
@@ -1030,7 +1030,7 @@
       "pendingStates": [
         "ME"
       ],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-09-01",
       "completionDate": "2027-07-01",
       "url": "https://clinicaltrials.gov/study/NCT04994015",
@@ -1072,7 +1072,7 @@
         "WA"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "registryVerified": "2026-10-01",
       "completionDate": "2033-12-31",
       "url": "https://clinicaltrials.gov/study/NCT04477785",
@@ -1096,7 +1096,7 @@
         "CO"
       ],
       "pendingStates": [],
-      "lastVerified": "2026-12-31",
+      "lastVerified": "2027-01-01",
       "url": "https://clinicaltrials.gov/study/NCT07949721",
       "title": "Remote high-intensity strength training and sleep",
       "intervention": "High-intensity strength exercise over Zoom, 3 sessions a week for 12 weeks, partly supervised by a physical therapist",
